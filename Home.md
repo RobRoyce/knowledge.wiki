@@ -1,1 +1,3 @@
-Welcome to the knowledge-canvas wiki!
+# Knowledge Canvas Whitepaper
+
+Coming Soon!
