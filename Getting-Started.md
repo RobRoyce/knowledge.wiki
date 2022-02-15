@@ -42,3 +42,18 @@ A `Project` has the following properties:
 - `Child Projects` (optional)
 
 
+# Adding a Knowledge Source
+Now that we have a project to work with, let's go ahead and add some Knowledge Sources. We'll explain what a Knowledge Source is and how they are used later. For now, just think of a Knowledge Source as any file, web link, document, image, etc. There are several ways to do so:
+
+1. Drag-and-drop
+2. Select files from a list
+3. Paste a link
+4. (Advanced) Enable file watcher
+
+## Drag-and-drop
+
+## Select files from a list
+
+## Paste a link
+
+## (Advanced) Enable file watcher
