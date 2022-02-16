@@ -1,6 +1,6 @@
 **Note:** this page is under construction and is therefore incomplete. We appreciate your patience while we work on the docs.
 
-# Intro
+# Introduction
 Knowledge Canvas works with two main data types: `Projects` and `Knowledge Sources`. `Projects` are used to organize `Knowledge Sources`, in the same way files are stored in folders on a computer. From the following screenshot, we can see that folders can contain any number of files and sub-folders. In the same way, `Projects` can contain any number of `Knowledge Sources` or `Sub-Projects`.
 
 <img width="598" alt="image" src="https://user-images.githubusercontent.com/19367848/153925635-80e8f2db-2f47-42f2-abe0-50cd1734b588.png">
