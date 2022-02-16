@@ -1,3 +1,5 @@
+**Note:** this page is under construction and is therefore incomplete. We appreciate your patience while we work on the docs.
+
 # Intro
 Knowledge Canvas works with two main data types: `Projects` and `Knowledge Sources`. `Projects` are used to organize `Knowledge Sources`, in the same way files are stored in folders on a computer. From the following screenshot, we can see that folders can contain any number of files and sub-folders. In the same way, `Projects` can contain any number of `Knowledge Sources` or `Sub-Projects`.
 
@@ -43,7 +45,7 @@ A `Project` has the following properties:
 
 
 # Adding a Knowledge Source
-Now that we have a project to work with, let's go ahead and add some Knowledge Sources. We'll explain what a Knowledge Source is and how they are used later. For now, just think of a Knowledge Source as any file, web link, document, image, etc. There are several ways to do so:
+Now that we have a project to work with, let's go ahead and add some Knowledge Sources. We'll explain what a Knowledge Source is and how they are used later. For now, just think of a Knowledge Source as any file, web link, document, image, etc. There are several ways to add Knowledge Sources to a Project:
 
 1. Drag-and-drop
 2. Select files from a list
