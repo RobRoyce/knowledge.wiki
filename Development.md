@@ -8,6 +8,15 @@ Note: the **two main entry points are src/kc_electron and src/kc_angular**. Brow
 - Yarn: 3.1.1 (v2)
 - NPM: 8.1.2
 
+You may want to run the following yarn commands as well:
+
+```shell
+yarn set version berry
+yarn plugin import typescript
+yarn plugin import workspace-tools
+
+```
+
 2. Install node modules using the following command:
 
 ```shell
