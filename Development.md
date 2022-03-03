@@ -4,11 +4,11 @@ Note: the **two main entry points are src/kc_electron and src/kc_angular**. Brow
 
 1. Make sure you have Node, NPM, and Yarn installed. The following versions were used at the time of this writing:
 
-- Node: 16.13.1
-- Yarn: 3.1.1 (v2)
+- [Node.js](https://nodejs.org/ru/blog/release/v16.13.1/): 16.13.1
 - NPM: 8.1.2
+- [Yarn](https://classic.yarnpkg.com/lang/en/docs/install/#mac-stable): 3.1.1 (v2)
 
-You may want to run the following yarn commands as well:
+After installing Node.js and Yarn, run the following commands to ensure you have the correct Yarn plugins.
 
 ```shell
 yarn set version berry
