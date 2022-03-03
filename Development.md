@@ -19,6 +19,22 @@ yarn plugin import workspace-tools
 yarn install
 ```
 
+**Note:** the contents of the file `.yarnrc.yml` should be the following:
+
+```shell
+nodeLinker: node-modules
+
+plugins:
+  - path: .yarn/plugins/@yarnpkg/plugin-typescript.cjs
+    spec: "@yarnpkg/plugin-typescript"
+  - path: .yarn/plugins/@yarnpkg/plugin-workspace-tools.cjs
+    spec: "@yarnpkg/plugin-workspace-tools"
+
+yarnPath: .yarn/releases/yarn-3.1.1.cjs
+```
+
+However, it has been pointed out that there are issues with Yarn that cause the build to fail. The best way to get around this issue is to remove the original `.yarnrc.yml`, run the above commands, then prepend the line `nodeLinker: node-modules` **before** running `yarn install`. This is a temporary workaround.
+
 3. Build and run the project:
 
 ```shell
