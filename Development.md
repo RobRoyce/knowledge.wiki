@@ -8,18 +8,14 @@ Note: the **two main entry points are src/kc_electron and src/kc_angular**. Brow
 - NPM: 8.1.2
 - [Yarn](https://classic.yarnpkg.com/lang/en/docs/install/#mac-stable): 3.1.1 (v2)
 
-After installing Node.js and Yarn, run the following commands to ensure you have the correct Yarn plugins.
+After installing Node.js and Yarn, clone the repo and run the following commands (from the repo root directory) to ensure you have the correct Yarn plugins.
+
+2. Install node modules using the following command:
 
 ```shell
 yarn set version berry
 yarn plugin import typescript
 yarn plugin import workspace-tools
-
-```
-
-2. Install node modules using the following command:
-
-```shell
 yarn install
 ```
 
