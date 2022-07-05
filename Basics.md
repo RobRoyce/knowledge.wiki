@@ -17,15 +17,17 @@ To view a complete list of **Source** data fields, see the [Knowledge Source mod
 
 ## **How are Sources imported?**
 
-`Knowledge` supports several methods for importing **Sources**:
+`Knowledge` supports several methods for importing **Sources** (see list below). When a **Source** is imported, it gets sent to the users `Inbox`. **Sources** remain in the users `Inbox` until they are assigned to a **Project**.
 
-  * **Manually**: users can click the `+ Files` or `+ Link` button to manually import a **Source**
+  * **Manual**: users can click the `+ Files` or `+ Link` button to manually import a **Source** (see image below)
 
   * **Drag and Drop**: anything that can be “drag-and-dropped” into the application can be turned into a **Source**
 
   * **Chrome and Firefox Extensions**: when enabled in `Import Settings`, users can import **Sources** by using the [Knowledge Extension](https://github.com/KnowledgeCanvas/extensions) in Chrome or Firefox.
 
   * **Autoscan**: periodically scan for new files in a pre-defined folder on the users local file system. Any files placed in that folder will automatically be moved to a centralized location (still on the users computer) and imported into `Knowledge`.
+
+![](https://user-images.githubusercontent.com/19367848/176006140-fc998ff7-a279-484c-b4d3-f320b41809f2.png)
 
 ## **Can I access Source metadata?**
 
