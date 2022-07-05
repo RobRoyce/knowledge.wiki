@@ -6,13 +6,13 @@ We will start our discussion with the definition of a **Source** (aka Knowledge 
 
 ## **What are Sources?**
 
-  * A **Source** is the most basic element in `Knowledge`, and is roughly equivalent to files in a file explorer, links in a bookmark manager, or tasks in a to-do list. **Sources** are created when users import supported digital resources, such as PDF files, Word docs, web links, and more.
+A **Source** is the most basic element in `Knowledge`, and is roughly equivalent to files in a file explorer, links in a bookmark manager, or tasks in a to-do list. **Sources** are created when users import supported digital resources, such as PDF files, Word docs, web links, and more.
 
-  * Although the underlying digital resources may be different (files, web links, calendar entries, etc), all **Sources** are treated the same way in `Knowledge`. Specifically, all **Sources** have a `title`, a list of `events` (date created, date due, date accessed, …), an `access link`, a list of `topics`, and more. **Sources** can be opened in their default application (Chrome, Microsoft Word, etc.), and certain types of **Sources** can even be previewed directly in `Knowledge` (Web pages and PDF files).
+Although the underlying digital resources may be different (files, web links, calendar entries, etc), all **Sources** are treated the same way in `Knowledge`. Specifically, all **Sources** have a `title`, a list of `events` (date created, date due, date accessed, …), an `access link`, a list of `topics`, and more. **Sources** can be opened in their default application (Chrome, Microsoft Word, etc.), and certain types of **Sources** can even be previewed directly in `Knowledge` (Web pages and PDF files).
 
-  * **Sources** are imported and organized *into* **Projects** (more on this later). In other words, if **Projects** are like folders in a file system, **Sources** are like the files contained within the folders.
+**Sources** are imported and organized *into* **Projects** (more on this later). In other words, if **Projects** are like folders in a file system, **Sources** are like the files contained within the folders.
 
-  * To view a complete list of **Source** data fields, see the [Knowledge Source model definition](https://github.com/KnowledgeCanvas/knowledge/blob/feat/ingest/src/kc_shared/models/knowledge.source.model.ts)
+To view a complete list of **Source** data fields, see the [Knowledge Source model definition](https://github.com/KnowledgeCanvas/knowledge/blob/feat/ingest/src/kc_shared/models/knowledge.source.model.ts)
 
 
 ## **How are Sources imported?**
