@@ -17,29 +17,23 @@ We will start our discussion with the definition of a **Source** (aka Knowledge 
 
 ## **How are Sources imported?**
 
-  * `Knowledge` supports several methods for importing **Sources**:
+`Knowledge` supports several methods for importing **Sources**:
 
-    * **Manually**: users can click the `+ Files` or `+ Link` button to manually import a **Source**
+  * **Manually**: users can click the `+ Files` or `+ Link` button to manually import a **Source**
 
-    * **Drag and Drop**: anything that can be “drag-and-dropped” into the application can be turned into a **Source**
+  * **Drag and Drop**: anything that can be “drag-and-dropped” into the application can be turned into a **Source**
 
-    * **Chrome and Firefox Extensions**: when enabled in `Import Settings`, users can import **Sources** by using the [Knowledge Extension](https://github.com/KnowledgeCanvas/extensions) in Chrome or Firefox.
+  * **Chrome and Firefox Extensions**: when enabled in `Import Settings`, users can import **Sources** by using the [Knowledge Extension](https://github.com/KnowledgeCanvas/extensions) in Chrome or Firefox.
 
-    * **Autoscan**: periodically scan for new files in a pre-defined folder on the users local file system. Any files placed in that folder will automatically be moved to a centralized location (still on the users computer) and imported into `Knowledge`.
+  * **Autoscan**: periodically scan for new files in a pre-defined folder on the users local file system. Any files placed in that folder will automatically be moved to a centralized location (still on the users computer) and imported into `Knowledge`.
 
 ## **Can I access Source metadata?**
 
-  * Absolutely! All metadata associated with a particular **Source** can be found in the `Source Details` view.
-
-  * Additionally, **Source** data models can be exported or copied directly to the users clipboard. **Source** metadata can be exported in either [JSON](https://en.wikipedia.org/wiki/JSON) or [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) formats.
+Absolutely! All metadata associated with a particular **Source** can be found in the `Source Details` view. Additionally, **Source** data models can be exported or copied directly to the users clipboard. **Source** metadata can be exported in either [JSON](https://en.wikipedia.org/wiki/JSON) or [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) formats.
 
 ## **What happens when a Source is deleted?**
 
-  * If the underlying resource is a web link, the **Source** is simply removed from `Knowledge`.
-
-  * If the underlying resource is a local file, the user may choose to delete the underlying file, or relocate it to a directory of their choosing.
-
-  * Regardless of underlying resource type, all metadata associated with a **Source** will be permanently deleted from `Knowledge`
+If the underlying resource is a web link, the **Source** is simply removed from `Knowledge`. If the underlying resource is a local file, the user may choose to delete the underlying file, or relocate it to a directory of their choosing. Regardless of underlying resource type, all metadata associated with a **Source** will be permanently deleted from `Knowledge`
 
 # Projects
 
