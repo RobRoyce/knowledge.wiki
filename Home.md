@@ -6,6 +6,7 @@ Knowledge was created by [Rob Royce](https://github.com/RobRoyce) and inspired b
 
 # Table of Contents
 
+- [Basics](../Basics)
 - [Getting Started](../Getting-Started)
 - [Developer Guide](../Development)
 - [Debug Guide](../Debugging)
