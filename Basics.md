@@ -1,5 +1,3 @@
-# Introduction
-
 This guide focuses on two fundamental concepts of the *Knowledge* application: **Sources** and **Projects**. After reading this guide, users will have a better understanding of **Sources** and **Projects**, including the various ways in which **Sources** can be imported, and how to structure **Projects** in a meaningful way.
 
 # Sources
