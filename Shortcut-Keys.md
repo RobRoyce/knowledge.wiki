@@ -7,6 +7,8 @@ With the release of version `0.5.4`, Knowledge Canvas is easier to navigate than
 * `⌘/ctrl + 4`: Switch to `Grid` view
 * `⌘/ctrl + 5`: Switch to `Calendar` view
 
+<img width="271" alt="image" src="https://user-images.githubusercontent.com/19367848/179428455-947130b2-fa96-488e-90cd-9cfe42d88d29.png">
+
 ### Misc Keys
 * `⌘/ctrl + p`: Open `Project Tree` dialog
 * `⌘/ctrl + ,`: Open `Settings` dialog
