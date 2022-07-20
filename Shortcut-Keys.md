@@ -12,7 +12,8 @@ With the release of version `0.5.4`, Knowledge Canvas is easier to navigate than
 ### Misc Keys
 * `⌘/ctrl + p`: Open `Project Tree` dialog
 * `⌘/ctrl + ,`: Open `Settings` dialog
-* `⌘/ctrl + f`: Open `Search` bar
+* `⌘/ctrl + f`: Focus `Search` bar
+* `⌘/ctrl + g`: Open `History` dropdown
 
 ### Table and Grid View Keys
 * `⌘/ctrl + [`: Jump to previous page
