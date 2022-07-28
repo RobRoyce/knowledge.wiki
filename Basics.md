@@ -50,5 +50,3 @@ Now that we have a better understanding of what a **Source** is, let’s talk ab
 ## **What are Projects?**
 
 
-<img width="260" alt="image" src="https://user-images.githubusercontent.com/19367848/179429544-03c51975-2d33-4048-b05f-febc6db62b38.png">
-
