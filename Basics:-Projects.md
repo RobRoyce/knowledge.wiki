@@ -14,7 +14,12 @@ Projects bring structure to the learning process by organizing information into 
 
 In `Knowledge`, there is **only one Project active at any given time**. Whenever you create a new Project, it is automatically set as the active Project.
 
-### Project Inheritance
+## How can I create Projects?
+
+The easiest way is to click the `+ Project` button in the Inbox. You can also navigate to the `Projects` tree and press the `+ Project` button there.
+![Screen Shot 2022-07-29 at 6 26 00 PM](https://user-images.githubusercontent.com/19367848/181865037-ebd0c94e-5511-446f-9977-4a345fa5fea2.png)
+
+## Project Inheritance
 
 Project inheritance is another important concept in `Knowledge`. Without getting too fancy, just think of it like our Math example above. Let's say we had a Project called Math, and that had sub-Projects called Arithmetic and Calculus, just like in the image. By Project inheritance, we can say that everything in the Arithmetic Project should *also* belong to the Math Project, but should *not* belong to the Calculus Project.
 
@@ -33,11 +38,6 @@ You can see this difference by comparing the two images below. The first image h
 ![Screen Shot 2022-07-29 at 7 03 52 PM](https://user-images.githubusercontent.com/19367848/181866141-be7ebeb8-8965-4dfb-8d83-d3b475660afc.png)
 
 Note that Project inheritance is a great way to filter out Sources you don't want to see. This is especially useful when you want to focus on a specific topic or subject.
-
-## How can I create Projects?
-
-The easiest way is to click the `+ Project` button in the Inbox. You can also navigate to the `Projects` tree and press the `+ Project` button there.
-![Screen Shot 2022-07-29 at 6 26 00 PM](https://user-images.githubusercontent.com/19367848/181865037-ebd0c94e-5511-446f-9977-4a345fa5fea2.png)
 
 ## How should I structure my Projects?
 
