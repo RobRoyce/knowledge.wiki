@@ -43,10 +43,3 @@ Absolutely! All metadata associated with a particular **Source** can be found in
 
 If the underlying resource is a web link, the **Source** is simply removed from `Knowledge`. If the underlying resource is a local file, the user may choose to delete the underlying file, or relocate it to a directory of their choosing. Regardless of underlying resource type, all metadata associated with a **Source** will be permanently deleted from `Knowledge`
 
-# Projects
-
-Now that we have a better understanding of what a **Source** is, let’s talk about how `Knowledge` uses **Projects** to organize **Sources**. We will follow up with a few common types of **Project** structures.
-
-## **What are Projects?**
-
-
