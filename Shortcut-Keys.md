@@ -13,6 +13,10 @@ With the release of version `0.5.4`, Knowledge Canvas is easier to navigate than
 * `⌘/ctrl + f`: Focus `Search` bar
 * `⌘/ctrl + g`: Open `History` dropdown
 
+### Inbox Keys
+* `⌘/ctrl + [`: Select previous Inbox source
+* `⌘/ctrl + ]`: Select next Inbox source
+
 ### Table and Grid View Keys
 * `⌘/ctrl + [`: Jump to previous page
 * `⌘/ctrl + ]`: Jump to next page
