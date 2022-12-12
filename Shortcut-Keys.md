@@ -1,5 +1,3 @@
-With the release of version `0.5.4`, Knowledge Canvas is easier to navigate than ever, thanks to a new set of hotkeys!
-
 ### Navigation Keys
 * `⌘/ctrl + 1`: Switch to `Inbox` view
 * `⌘/ctrl + 2`: Switch to `Project` view
