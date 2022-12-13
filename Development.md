@@ -1,12 +1,12 @@
 # Getting Started
 
-Note: the **two main entry points are src/kc_electron and src/kc_angular**. Browser extensions can be found in src/kc_extension but are experimental.
+**Note: there are two main entry points: src/kc_electron and src/kc_angular**
 
 1. Make sure you have Node, NPM, and Yarn installed. The following versions were used at the time of this writing:
 
 - [Node.js](https://nodejs.org/ru/blog/release/v16.13.1/): 16.13.1
 - NPM: 8.1.2
-- [Yarn](https://classic.yarnpkg.com/lang/en/docs/install/#mac-stable): 3.1.1 (v2)
+- [Yarn](https://classic.yarnpkg.com/lang/en/docs/install/#mac-stable): 3.2.4 (berry)
 
 After installing Node.js and Yarn, clone the repo and run the following commands (from the repo root directory) to ensure you have the correct Yarn plugins.
 
