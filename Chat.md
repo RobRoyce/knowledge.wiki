@@ -31,6 +31,30 @@ In addition to the Chat view, each Source has its own chat accessible through th
 <img width="1502" alt="image" src="https://user-images.githubusercontent.com/19367848/234198781-d14e3551-ae8c-4a41-998c-ba40be645fd9.png">
 
 
+
+# Obtaining an OpenAI API Key to use Chat in Knowledge
+
+To utilize the Chat view or Source chat in Knowledge, users need to sign up for an OpenAI API key and enter it into the Knowledge application. This section provides a step-by-step guide on how to obtain an OpenAI API key.
+
+
+1. Visit the [OpenAI website](https://platform.openai.com/overview) and click on "Sign Up" or "Sign In" if you already have an account.
+2. Complete the registration process and log in to your account.
+3. Navigate to the "View API Keys" section on your OpenAI Dashboard.
+4. Click on "Create a new secret key" and follow the prompts to generate your unique API key.
+5. Copy the generated API key to your clipboard, as you will need it to enable the Chat features in Knowledge.
+
+Once you have your API key, perform the following steps:
+
+1. Launch the Knowledge application.
+2. Click on the Chat icon on the left sidebar.
+3. A dialog will appear asking for your API Key. Paste the API key and click "Submit".
+4. If the API key works, the Chat view will be displayed, and the Source chat will be enabled whenever you view the details page of any individual Source.
+
+Note that your API key will be encrypted and written to a file on your computer.
+
+<img width="912" alt="image" src="https://user-images.githubusercontent.com/19367848/234200887-f0ff686d-e436-425d-9f29-661cf36fd022.png">
+
+
 # Summary
 
 The Chat feature in Knowledge enhances user interaction with Sources and Projects, facilitating learning and information gathering. With the Chat view and individual Source chats, users can conveniently communicate with agents representing their Sources and Projects, receiving valuable insights and recommendations tailored to their needs. By leveraging the Chat feature, users can optimize their learning experience within the Knowledge application.
