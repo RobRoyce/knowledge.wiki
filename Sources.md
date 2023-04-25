@@ -11,6 +11,8 @@ Each Source contains metadata that helps users to understand and manage their in
 * Extracted Metadata Tags: Information extracted from HTML and file sources, which can be used to categorize and search for Sources.
 * Source Link: A web URL or a path to a local file on the user's computer, allowing direct access to the Source.
 
+<img width="1304" alt="image" src="https://user-images.githubusercontent.com/19367848/234202129-b196d53b-84a4-4508-a298-f9b8895c7a9a.png">
+
 
 ## Topics
 
@@ -27,6 +29,9 @@ Knowledge automatically attempts to extract metadata for all Source types, inclu
 ## Accessing Source Metadata
 
 Source metadata can be accessed through the Source Details view, and the Source data models can be exported or copied directly to the user's clipboard. Metadata can be exported in either JSON or CSV formats.
+
+<img width="1304" alt="image" src="https://user-images.githubusercontent.com/19367848/234201986-879314ea-e6b5-4320-8de4-0184473cdc07.png">
+
 
 ## Deleting Sources
 
