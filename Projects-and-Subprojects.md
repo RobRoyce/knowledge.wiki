@@ -1,12 +1,12 @@
 # Introduction 
 This page provides a comprehensive overview of Projects and Subprojects in the Knowledge application, detailing their role in organizing Sources and explaining the concept of Project Inheritance. We also list some common Project hierarchies for different use cases.
 
-# What are Projects and Subprojects?
+## What are Projects and Subprojects?
 Projects and Subprojects are the primary organizational structures in Knowledge, designed to help users categorize and manage their Sources effectively. Projects can be thought of as containers that hold Sources and can be further divided into Subprojects, creating a hierarchy that enables users to break down complex concepts into smaller, more manageable parts.
 
 Subprojects are nested within their parent Projects and can have their own Subprojects, allowing users to create a multi-level hierarchy tailored to their specific needs.
 
-# Creating Projects and Subprojects
+## Creating Projects and Subprojects
 To create a Project:
 
 1. Open the Knowledge application.
@@ -18,7 +18,7 @@ To create a Subproject:
 1. Right-click on an existing Project in the Project Tree.
 2. Select "Add Subproject," and follow the same steps as above.
 
-# Organizing Sources with Projects and Subprojects
+## Organizing Sources with Projects and Subprojects
 
 Projects and Subprojects are essential for keeping your Sources organized and easily accessible. By assigning Sources to Projects or Subprojects, you can group them based on common themes or ideas, making it easier to navigate and manage your information.
 
@@ -30,7 +30,7 @@ To assign a Source to a Project or Subproject:
 
 You can also use the "Import All" option to import all Sources in the Inbox to the chosen Project or Subproject at once.
 
-# Project Inheritance
+## Project Inheritance
 
 [Project Inheritance](https://github.com/KnowledgeCanvas/knowledge/wiki/Project-Inheritance) is a powerful feature in Knowledge that allows higher-level Projects to inherit the Sources of all their descendant Projects and Subprojects. When a Project is active, its Sources and the Sources of all its Subprojects become visible and accessible.
 
