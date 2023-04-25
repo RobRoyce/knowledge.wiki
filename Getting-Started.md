@@ -1,5 +1,3 @@
-# Getting Started with Knowledge
-
 Welcome to the Getting Started guide for the Knowledge application! In this guide, you'll find step-by-step instructions and guidance for setting up and using the Knowledge application for the first time.
 
 ## Installation
