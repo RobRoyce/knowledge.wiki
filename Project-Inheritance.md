@@ -18,7 +18,8 @@ Here's a step-by-step guide on how to access inherited Sources:
 2. Locate the "Projects" panel on the left side of the interface.
 3. Click on the desired Project to activate it.
 4. Once the Project is active, navigate to any of the available views (Graph, Table, Grid, Calendar, or Chat) to see the inherited Sources.
-Benefits of Project Inheritance
+
+# Benefits of Project Inheritance
 
 Project Inheritance offers several advantages when it comes to organizing and managing Sources:
 
