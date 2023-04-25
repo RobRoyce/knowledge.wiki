@@ -1,5 +1,3 @@
-# Chat Feature in Knowledge
-
 This wiki page provides a comprehensive overview of the Chat feature in Knowledge, explaining how it enhances user interaction with Sources and Projects. The Chat feature is available in two forms: the Chat view and individual Source chats accessible through the Source details page.
 
 # Overview of the Chat Feature
