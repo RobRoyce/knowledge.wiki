@@ -5,6 +5,7 @@
 * `⌘/ctrl + 4`: Switch to `Table` view
 * `⌘/ctrl + 5`: Switch to `Grid` view
 * `⌘/ctrl + 6`: Switch to `Calendar` view
+* `⌘/ctrl + 7`: Switch to `Chat` view
 * `⌘/ctrl + ,`: Open `Settings` dialog
 
 ### Misc Keys
