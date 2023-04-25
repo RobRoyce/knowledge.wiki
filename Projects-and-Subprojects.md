@@ -1,8 +1,10 @@
-# Introduction 
 This page provides a comprehensive overview of Projects and Subprojects in the Knowledge application, detailing their role in organizing Sources and explaining the concept of Project Inheritance. We also list some common Project hierarchies for different use cases.
 
 ## What are Projects and Subprojects?
 Projects and Subprojects are the primary organizational structures in Knowledge, designed to help users categorize and manage their Sources effectively. Projects can be thought of as containers that hold Sources and can be further divided into Subprojects, creating a hierarchy that enables users to break down complex concepts into smaller, more manageable parts.
+
+<img width="1330" alt="image" src="https://user-images.githubusercontent.com/19367848/234202482-0b97e40b-c9c0-4aca-9c6a-0458d2b289ce.png">
+
 
 Subprojects are nested within their parent Projects and can have their own Subprojects, allowing users to create a multi-level hierarchy tailored to their specific needs.
 
@@ -17,6 +19,9 @@ To create a Subproject:
 
 1. Right-click on an existing Project in the Project Tree.
 2. Select "Add Subproject," and follow the same steps as above.
+
+<img width="1287" alt="image" src="https://user-images.githubusercontent.com/19367848/234203049-1b0491a9-cf40-4c1a-a364-06c108a3c11b.png">
+
 
 ## Organizing Sources with Projects and Subprojects
 
@@ -36,7 +41,7 @@ You can also use the "Import All" option to import all Sources in the Inbox to t
 
 This feature streamlines the organization and navigation process by enabling users to view and interact with all relevant Sources in one place, without having to go through multiple Subprojects individually.
 
----
+<img width="1287" alt="image" src="https://user-images.githubusercontent.com/19367848/234202731-bc5263cd-8f69-436b-b0c6-c431feff5c80.png">
 
 # Recommended Project Structures
 
