@@ -8,6 +8,9 @@ Project Inheritance is a key feature in Knowledge that enables higher-level Proj
 
 In other words, Project Inheritance allows users to consolidate and view all relevant Sources from different levels of the Project hierarchy in one place, without having to navigate through multiple Subprojects individually.
 
+<img width="1287" alt="image" src="https://user-images.githubusercontent.com/19367848/234203452-ae11b047-2621-4d51-941e-c1beb825ed7b.png">
+
+
 # How Does Project Inheritance Work?
 
 When you activate a Project, Knowledge automatically compiles all the Sources associated with that Project and its Subprojects. The inherited Sources are then displayed in various views, such as the Graph view, Table view, Grid view, and Calendar view, enabling users to interact with and explore all relevant information more efficiently.
@@ -18,6 +21,9 @@ Here's a step-by-step guide on how to access inherited Sources:
 2. Locate the "Projects" panel on the left side of the interface.
 3. Click on the desired Project to activate it.
 4. Once the Project is active, navigate to any of the available views (Graph, Table, Grid, Calendar, or Chat) to see the inherited Sources.
+
+<img width="1287" alt="image" src="https://user-images.githubusercontent.com/19367848/234203594-559838eb-1ff9-4649-9781-74ab7f8a0807.png">
+
 
 # Benefits of Project Inheritance
 
