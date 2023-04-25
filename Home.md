@@ -7,7 +7,7 @@ In this wiki, you'll find a detailed overview of the features, functions, and us
 
 - [Getting Started](./Getting-Started): Find step-by-step instructions and guidance for setting up and using the Knowledge application for the first time.
 - [Sources](./Sources): Learn about the different types of Sources in Knowledge and how to manage them.
-- [Projects and Subprojects](./Projects): Understand the role of Projects and Subprojects in organizing information and creating a hierarchy.
+- [Projects and Subprojects](./Projects-and-Subprojects): Understand the role of Projects and Subprojects in organizing information and creating a hierarchy.
 - [Project Inheritance](./Inheritance): Explore the concept of Project Inheritance and how it helps to structure and display information.
 - [Views](./Views): Get acquainted with the various views available in Knowledge, such as Inbox, Graph, Table, Grid, Calendar, and Chat.
 - [Chat Feature](./Chat): Discover the chat feature and how it enhances your learning experience by interacting with Source and Project agents.
