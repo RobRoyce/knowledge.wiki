@@ -9,7 +9,7 @@ Each Source contains metadata that helps users to understand and manage their in
 * Icons: Visual identifiers that help users recognize the type or content of the Source.
 * Thumbnails: Images that provide a preview of the Source's content.
 * Extracted Metadata Tags: Information extracted from HTML and file sources, which can be used to categorize and search for Sources.
-* Source Link: A web URL or a path to a local file on the user's computer, allowing direct access to the Source.
+* Access Link: A web URL or a path to a local file on the user's computer, allowing direct access to the Source.
 
 <img width="1304" alt="image" src="https://user-images.githubusercontent.com/19367848/234202129-b196d53b-84a4-4508-a298-f9b8895c7a9a.png">
 
