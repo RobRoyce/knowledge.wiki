@@ -16,5 +16,6 @@ In this wiki, you'll find a detailed overview of the features, functions, and us
 To get started, click on one of the sections above or use the navigation menu to explore the Knowledge application wiki.
 
 ## Developer Information
+- [Feature Roadmap](./Feature-Roadmap): A list of existing and planned features.
 - [Developer Guide](./Development): Interested in contributing to Knowledge? Check here first!
 - [Debug Guide](./Debugging): Something not working? Check here for debug and troubleshooting information.
