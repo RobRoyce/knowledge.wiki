@@ -25,7 +25,7 @@ To view a complete list of **Source** data fields, see the [Knowledge Source mod
 
   * **Autoscan**: periodically scan for new files in a pre-defined folder on the users local file system. Any files placed in that folder will automatically be moved to a centralized location (still on the users computer) and imported into `Knowledge`. To enable **Autoscan**, simply navigate to the `Settings > Import` and press the `Autoscan` toggle button.
 
-![](https://user-images.githubusercontent.com/19367848/176006140-fc998ff7-a279-484c-b4d3-f320b41809f2.png)
+![image](https://github.com/KnowledgeCanvas/knowledge/assets/19367848/4448032e-c2d8-4044-be3e-3bca780cea2e)
 
 ## Is metadata automatically extracted?
 
