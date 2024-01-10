@@ -1,4 +1,4 @@
-There are two main entry points for development: src/kc_electron and src/kc_angular
+There are two main entry points for development: `src/kc_electron` and `src/kc_angular`
 
 - `kc_electron` contains all of the files for setting up Electron, IPC (inter-process communication) between the main and renderer processes, all functionality that deals directly with the Operating System (OS), and the servers used for the Chrome extension and chatting via the OpenAI API.
 - `kc_angular` contains all of the Angular (UI) code that runs in the renderer process.
@@ -76,18 +76,6 @@ yarn build
 yarn start
 ```
 
-## (OPTIONAL) clean the project and delete build files
-
-```shell
-yarn clean
-```
-
-## (OPTIONAL) purge dependencies and clear caches
-
-```shell
-yarn purge
-```
-
 # Using Watchers for Real-Time Development
 
 This will allow you to refresh the application and see changes in real-time, without having to recompile Electron and Angular code (the watchers auto-compile as files are
@@ -107,6 +95,22 @@ yarn start &
 **Note:** changes made in `kc_angular` __do not__ require you to restart the app, you can simply reload the page using `CMD+R` (MacOS) or `CTRL+R / F5` (Linux/Windows)
 
 You can also choose to run `yarn watch-main` and `yarn watch-electron` (without the `-dev`), but they will take longer to transpile and build, and no source map will be produced.
+
+# Cleanup and Purging
+
+The following commands provide convenience methods for removing installed dependencies and generated build files. This is useful for ensuring a blank-slate, and are always run before producing distributable binaries.
+
+## Clean the project and delete build files
+
+```shell
+yarn clean
+```
+
+## Purge dependencies and clear caches
+
+```shell
+yarn purge
+```
 
 # Create distributable binaries for MacOS, Windows and Linux
 
