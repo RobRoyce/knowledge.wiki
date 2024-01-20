@@ -50,7 +50,7 @@ Due to technical limitations, Knowledge is currently only able to read (and ther
 - `.htm`
 - `.css`
 - `.scss`
-- `.dockerfile`
+- `Dockerfile`
 - `.json`
 - `.xml`
 - `.yaml`
