@@ -28,6 +28,28 @@ In addition to the Chat view, each Source has its own chat accessible through th
 
 <img width="1502" alt="image" src="https://user-images.githubusercontent.com/19367848/234198781-d14e3551-ae8c-4a41-998c-ba40be645fd9.png">
 
+## Supported File Types
+
+Due to technical limitations, Knowledge is currently only able to read (and therefore chat about) the following file types (PDF, Code, and plain-text):
+
+- `.txt` 
+- `.md` 
+- `.html` 
+- `.ht`
+- `.py`
+- `.js`
+- `.ts`
+- `.java`
+- `.c`
+- `.cpp`
+- `.h`
+- `.hpp`
+- `.cs`
+- `.go`
+- `.rs`
+- `.sh`
+
+
 
 
 # Obtaining an OpenAI API Key to use Chat in Knowledge
