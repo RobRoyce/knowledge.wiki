@@ -32,24 +32,46 @@ In addition to the Chat view, each Source has its own chat accessible through th
 
 Due to technical limitations, Knowledge is currently only able to read (and therefore chat about) the following file types (PDF, Code, and plain-text):
 
-- `.txt` 
-- `.md` 
-- `.html` 
-- `.ht`
-- `.py`
-- `.js`
-- `.ts`
-- `.java`
+- `.pdf`
+- `.txt`
 - `.c`
-- `.cpp`
 - `.h`
+- `.cpp`
 - `.hpp`
 - `.cs`
 - `.go`
 - `.rs`
 - `.sh`
-
-
+- `.py`
+- `.js`
+- `.ts`
+- `.java`
+- `.html`
+- `.htm`
+- `.css`
+- `.scss`
+- `.dockerfile`
+- `.json`
+- `.xml`
+- `.yaml`
+- `.yml`
+- `.md`
+- `.jsx`
+- `.rb`
+- `.rake`
+- `.pl`
+- `.php`
+- `.sql`
+- `.swift`
+- `.kt`
+- `.jl`
+- `.graphql`
+- `.erl`
+- `.d`
+- `.curl`
+- `.diff`
+- `.liquid`
+- `.r`
 
 
 # Obtaining an OpenAI API Key to use Chat in Knowledge
